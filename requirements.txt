@@ -1,0 +1,8 @@
+tensorflow-macos
+tensorflow-metal
+numpy
+matplotlib
+opencv-python
+scikit-learn
+pandas
+imutils
